@@ -11,3 +11,5 @@ export interface IBudgetNotesRepository {
 export interface ICommandHandler<TCommand> {
   execute(command: TCommand): Promise<void>;
 }
+
+export type AddNoteToBudgetResult = void;
